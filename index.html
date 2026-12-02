@@ -569,10 +569,10 @@
   
     .header-content {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 120px;
+      grid-template-columns: 120px minmax(0, 1fr);
       grid-template-areas:
-        "title logo"
-        "user user";
+        "logo title"
+        "logo user";
       gap: 10px;
       height: auto;
       align-items: center;
@@ -602,7 +602,7 @@
       max-width: 100%;
       object-fit: contain;
       transform: scale(2);
-      transform-origin: right center;
+      transform-origin: left center;
     }
   
     .header-user {
@@ -638,8 +638,8 @@
   
     .header-content {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) auto 120px;
-      grid-template-areas: "title user logo";
+      grid-template-columns: 120px minmax(0, 1fr) auto;
+      grid-template-areas: "logo title user";
       gap: 10px;
       height: auto;
     }
@@ -683,7 +683,7 @@
       height: 100px;
       object-fit: contain;
       transform: scale(2);
-      transform-origin: right center;
+      transform-origin: left center;
     }
   }
     
@@ -735,6 +735,10 @@
   
   <header class="topbar">
     <div class="header-content">
+
+      <img src="img/logo-escuela.png"
+           alt="Logo de la escuela"
+           class="school-logo">
   
       <div class="header-title">
         <h1>Registro de Materiales e Insumos</h1>
@@ -747,10 +751,6 @@
           Cerrar sesión
         </button>
       </div>
-  
-      <img src="img/logo-escuela.png"
-           alt="Logo de la escuela"
-           class="school-logo">
   
     </div>
   </header>
